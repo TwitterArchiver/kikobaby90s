@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125748562919407616"
+      ],
+      "media_source_tweet_id": [
+        "2125748754917802335"
+      ]
+    },
+    "author_id": "1745165412441206784",
+    "conversation_id": "2126589504261619766",
+    "created_at": "2026-11-28T08:10:22.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T09:10:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126589504261619766"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1907099449727524864",
+          "start": 3,
+          "username": "Rowanchen4698"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jNeUtOazcr",
+          "end": 51,
+          "expanded_url": "https://x.com/Rowanchen4698/status/2125748754917802335/photo/1",
+          "media_key": "3_2125748562919407616",
+          "start": 28,
+          "url": "https://t.co/jNeUtOazcr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126589504261619766",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125748562919407616"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 120
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125748754917802335",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Rowanchen4698: 是不是太地狱了。 https://t.co/jNeUtOazcr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 932,
+        "media_key": "3_2125748562919407616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYAtDiabwAAcciX.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125748562919407616"
+          ],
+          "media_source_tweet_id": [
+            "2125748754917802335"
+          ]
+        },
+        "author_id": "1745165412441206784",
+        "conversation_id": "2126589504261619766",
+        "created_at": "2026-11-28T08:10:22.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T09:10:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126589504261619766"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1907099449727524864",
+              "start": 3,
+              "username": "Rowanchen4698"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jNeUtOazcr",
+              "end": 51,
+              "expanded_url": "https://x.com/Rowanchen4698/status/2125748754917802335/photo/1",
+              "media_key": "3_2125748562919407616",
+              "start": 28,
+              "url": "https://t.co/jNeUtOazcr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126589504261619766",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125748562919407616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 120
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125748754917802335",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Rowanchen4698: 是不是太地狱了。 https://t.co/jNeUtOazcr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125748562919407616"
+          ]
+        },
+        "author_id": "1907099449727524864",
+        "conversation_id": "2125748754917802335",
+        "created_at": "2026-11-26T00:29:32.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T01:29:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125748754917802335"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jNeUtOazcr",
+              "end": 32,
+              "expanded_url": "https://x.com/Rowanchen4698/status/2125748754917802335/photo/1",
+              "media_key": "3_2125748562919407616",
+              "start": 9,
+              "url": "https://t.co/jNeUtOazcr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125748754917802335",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125748562919407616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 148,
+          "impression_count": 246927,
+          "like_count": 5434,
+          "quote_count": 6,
+          "reply_count": 52,
+          "retweet_count": 120
+        },
+        "reply_settings": "everyone",
+        "text": "是不是太地狱了。 https://t.co/jNeUtOazcr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T19:27:27.000Z",
+        "description": "我是粥粥 发点自己想发的 查成分回fo 温良人格ing 爱你们😽\n@KIKOBABY1910ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 33,
+                "username": "KIKOBABY1910ovo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KIKOBABY90s",
+                "end": 23,
+                "expanded_url": "https://t.me/KIKOBABY90s",
+                "start": 0,
+                "url": "https://t.co/J1sOuiCKyd"
+              }
+            ]
+          }
+        },
+        "id": "1745165412441206784",
+        "is_identity_verified": false,
+        "location": "🚪128/188/520",
+        "most_recent_tweet_id": "2126589504261619766",
+        "name": "RuGirll5BaBe1 ♱",
+        "pinned_tweet_id": "2096893834768584943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745165412441206784/1704915071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084268123428098048/lN6B9rBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1930,
+          "following_count": 122,
+          "like_count": 1941,
+          "listed_count": 4,
+          "media_count": 92,
+          "tweet_count": 684
+        },
+        "url": "https://t.co/J1sOuiCKyd",
+        "username": "KIKOBABY90s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-01T15:57:38.000Z",
+        "description": "中国政治异见者，民主人士，社会观察家，政治评论员，历史爱好者，哲学家，无党派\n07艺术生｜记录内心想法，欢迎各位投稿\n独立思考，明辨是非。",
+        "id": "1907099449727524864",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126588214316339478",
+        "name": "Rowan chen（薄肌版）",
+        "pinned_tweet_id": "2126495468834455660",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907099449727524864/1791220767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079501248685047808/0bvQcpOo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9180,
+          "following_count": 8912,
+          "like_count": 36852,
+          "listed_count": 5,
+          "media_count": 1212,
+          "tweet_count": 30933
+        },
+        "url": "",
+        "username": "Rowanchen4698",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

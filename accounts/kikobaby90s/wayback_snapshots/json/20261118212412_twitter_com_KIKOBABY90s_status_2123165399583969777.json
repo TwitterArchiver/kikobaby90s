@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1745165412441206784",
+    "conversation_id": "2123165399583969777",
+    "created_at": "2026-11-18T21:24:12.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T22:24:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123165399583969777"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2031216746502533120",
+          "start": 3,
+          "username": "jileshiyanshi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123165399583969777",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 48
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122997780776206404",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jileshiyanshi: 我的推特已经养好了，主页全是翻译自各种语言的oder，地雷妹，药娘，男娘，疯子，精神病人，我感觉自己像回家了一样安心又温暖"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1745165412441206784",
+        "conversation_id": "2123165399583969777",
+        "created_at": "2026-11-18T21:24:12.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T22:24:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123165399583969777"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2031216746502533120",
+              "start": 3,
+              "username": "jileshiyanshi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123165399583969777",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 48
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122997780776206404",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jileshiyanshi: 我的推特已经养好了，主页全是翻译自各种语言的oder，地雷妹，药娘，男娘，疯子，精神病人，我感觉自己像回家了一样安心又温暖"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031216746502533120",
+        "conversation_id": "2122997780776206404",
+        "created_at": "2026-11-18T10:18:08.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:18:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122997780776206404"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122997780776206404",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 8473,
+          "like_count": 414,
+          "quote_count": 6,
+          "reply_count": 13,
+          "retweet_count": 48
+        },
+        "reply_settings": "everyone",
+        "text": "我的推特已经养好了，主页全是翻译自各种语言的oder，地雷妹，药娘，男娘，疯子，精神病人，我感觉自己像回家了一样安心又温暖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T19:27:27.000Z",
+        "description": "我是粥粥 发点自己想发的 查成分回fo 温良人格ing 爱你们😽\n@KIKOBABY1910ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 33,
+                "username": "KIKOBABY1910ovo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KIKOBABY90s",
+                "end": 23,
+                "expanded_url": "https://t.me/KIKOBABY90s",
+                "start": 0,
+                "url": "https://t.co/J1sOuiCKyd"
+              }
+            ]
+          }
+        },
+        "id": "1745165412441206784",
+        "is_identity_verified": false,
+        "location": "🚪128/188/520",
+        "most_recent_tweet_id": "2123165399583969777",
+        "name": "RuGirll5BaBe1 ♱",
+        "pinned_tweet_id": "2096893834768584943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745165412441206784/1704915071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084268123428098048/lN6B9rBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1922,
+          "following_count": 121,
+          "like_count": 1911,
+          "listed_count": 4,
+          "media_count": 95,
+          "tweet_count": 679
+        },
+        "url": "https://t.co/J1sOuiCKyd",
+        "username": "KIKOBABY90s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "本X账号不一定什么时候就没，请添加下方网址的telegram以及Discord以获得持续更新。以禁毒、法律教育及损害减少（harmreduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jile.bid",
+                "end": 23,
+                "expanded_url": "https://jile.bid/",
+                "start": 0,
+                "url": "https://t.co/7ZLN8vxqmC"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123080577414742092",
+        "name": "极乐实验室🍀",
+        "pinned_tweet_id": "2116003547997446334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1794920066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122239307570417664/rZlBwpnb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3352,
+          "following_count": 5201,
+          "like_count": 967,
+          "listed_count": 5,
+          "media_count": 38,
+          "tweet_count": 952
+        },
+        "url": "https://t.co/7ZLN8vxqmC",
+        "username": "jileshiyanshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109301295933014016"
+      ]
+    },
+    "author_id": "1745165412441206784",
+    "conversation_id": "2109301309526704545",
+    "created_at": "2026-10-11T15:13:15.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T16:13:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109301309526704545"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/GwqVEyWasa",
+          "end": 32,
+          "expanded_url": "https://x.com/KIKOBABY90s/status/2109301309526704545/photo/1",
+          "media_key": "3_2109301295933014016",
+          "start": 9,
+          "url": "https://t.co/GwqVEyWasa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109301309526704545",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109301295933014016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我纹了一个麻麻🤓 https://t.co/GwqVEyWasa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109301295933014016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUW-WmRbwAAX9ZA.jpg",
+        "width": 1378
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109301295933014016"
+          ]
+        },
+        "author_id": "1745165412441206784",
+        "conversation_id": "2109301309526704545",
+        "created_at": "2026-10-11T15:13:15.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:13:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109301309526704545"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GwqVEyWasa",
+              "end": 32,
+              "expanded_url": "https://x.com/KIKOBABY90s/status/2109301309526704545/photo/1",
+              "media_key": "3_2109301295933014016",
+              "start": 9,
+              "url": "https://t.co/GwqVEyWasa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109301309526704545",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109301295933014016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我纹了一个麻麻🤓 https://t.co/GwqVEyWasa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T19:27:27.000Z",
+        "description": "我是粥粥 发点自己想发的 查成分回fo 温良人格ing 爱你们😽\n@KIKOBABY1910ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 33,
+                "username": "KIKOBABY1910ovo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KIKOBABY90s",
+                "end": 23,
+                "expanded_url": "https://t.me/KIKOBABY90s",
+                "start": 0,
+                "url": "https://t.co/J1sOuiCKyd"
+              }
+            ]
+          }
+        },
+        "id": "1745165412441206784",
+        "is_identity_verified": false,
+        "location": "🚪128/188/520",
+        "most_recent_tweet_id": "2109301309526704545",
+        "name": "RuGirll5BaBe1 ♱",
+        "pinned_tweet_id": "2096893834768584943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745165412441206784/1704915071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084268123428098048/lN6B9rBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1866,
+          "following_count": 127,
+          "like_count": 1798,
+          "listed_count": 3,
+          "media_count": 90,
+          "tweet_count": 642
+        },
+        "url": "https://t.co/J1sOuiCKyd",
+        "username": "KIKOBABY90s",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

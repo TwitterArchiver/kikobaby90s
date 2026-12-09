@@ -1,0 +1,539 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112953045034409985"
+      ],
+      "media_source_tweet_id": [
+        "2112953056119919065"
+      ]
+    },
+    "author_id": "1745165412441206784",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2113595661044101176",
+    "created_at": "2026-10-23T11:37:28.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T12:37:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113595661044101176"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1680629468589875201",
+          "start": 3,
+          "username": "xilai4973"
+        },
+        {
+          "end": 24,
+          "id": "2091849876154023937",
+          "start": 15,
+          "username": "LinAei6g"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RM12RH4E3K",
+          "end": 70,
+          "expanded_url": "https://x.com/xilai4973/status/2112953056119919065/photo/1",
+          "media_key": "3_2112953045034409985",
+          "start": 47,
+          "url": "https://t.co/RM12RH4E3K"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113595661044101176",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112953045034409985"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 49
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112953056119919065",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xilai4973: @LinAei6g 我每天就像习近平发现翻译被关在门外一样无助 https://t.co/RM12RH4E3K"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1136,
+        "media_key": "3_2112953045034409985",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVK3mXxbIAE7czC.jpg",
+        "width": 776
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112953045034409985"
+          ],
+          "media_source_tweet_id": [
+            "2112953056119919065"
+          ]
+        },
+        "author_id": "1745165412441206784",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2113595661044101176",
+        "created_at": "2026-10-23T11:37:28.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T12:37:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113595661044101176"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1680629468589875201",
+              "start": 3,
+              "username": "xilai4973"
+            },
+            {
+              "end": 24,
+              "id": "2091849876154023937",
+              "start": 15,
+              "username": "LinAei6g"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RM12RH4E3K",
+              "end": 70,
+              "expanded_url": "https://x.com/xilai4973/status/2112953056119919065/photo/1",
+              "media_key": "3_2112953045034409985",
+              "start": 47,
+              "url": "https://t.co/RM12RH4E3K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113595661044101176",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112953045034409985"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 49
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112953056119919065",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xilai4973: @LinAei6g 我每天就像习近平发现翻译被关在门外一样无助 https://t.co/RM12RH4E3K"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112953045034409985"
+          ]
+        },
+        "author_id": "1680629468589875201",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2112930901952958633",
+        "created_at": "2026-10-21T17:04:00.000Z",
+        "display_text_range": [
+          10,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T18:04:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112953056119919065"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2091849876154023937",
+              "start": 0,
+              "username": "LinAei6g"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RM12RH4E3K",
+              "end": 55,
+              "expanded_url": "https://x.com/xilai4973/status/2112953056119919065/photo/1",
+              "media_key": "3_2112953045034409985",
+              "start": 32,
+              "url": "https://t.co/RM12RH4E3K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112953056119919065",
+        "in_reply_to_user_id": "2091849876154023937",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112953045034409985"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 69,
+          "impression_count": 19083,
+          "like_count": 791,
+          "quote_count": 12,
+          "reply_count": 13,
+          "retweet_count": 49
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112930901952958633",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LinAei6g 我每天就像习近平发现翻译被关在门外一样无助 https://t.co/RM12RH4E3K"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T19:27:27.000Z",
+        "description": "我是粥粥 发点自己想发的 查成分回fo 温良人格ing 爱你们😽\n@KIKOBABY1910ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 33,
+                "username": "KIKOBABY1910ovo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KIKOBABY90s",
+                "end": 23,
+                "expanded_url": "https://t.me/KIKOBABY90s",
+                "start": 0,
+                "url": "https://t.co/J1sOuiCKyd"
+              }
+            ]
+          }
+        },
+        "id": "1745165412441206784",
+        "is_identity_verified": false,
+        "location": "🚪128/188/520",
+        "most_recent_tweet_id": "2113595661044101176",
+        "name": "RuGirll5BaBe1 ♱",
+        "pinned_tweet_id": "2096893834768584943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745165412441206784/1704915071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084268123428098048/lN6B9rBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1885,
+          "following_count": 124,
+          "like_count": 1861,
+          "listed_count": 3,
+          "media_count": 92,
+          "tweet_count": 661
+        },
+        "url": "https://t.co/J1sOuiCKyd",
+        "username": "KIKOBABY90s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-16T17:25:27.000Z",
+        "description": "习惯了近来平平淡淡的日子",
+        "id": "1680629468589875201",
+        "is_identity_verified": false,
+        "location": "瀛台",
+        "most_recent_tweet_id": "2113503155917091077",
+        "name": "白逍林",
+        "pinned_tweet_id": "2111414521331937457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680629468589875201/1792205201",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091207577225084928/qjnnFc2u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 402,
+          "following_count": 89,
+          "like_count": 3102,
+          "listed_count": 1,
+          "media_count": 37,
+          "tweet_count": 113
+        },
+        "url": "",
+        "username": "xilai4973",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-24T11:28:00.000Z",
+        "description": "千古興亡多少事？悠悠。不盡長江滾滾流",
+        "id": "2091849876154023937",
+        "is_identity_verified": false,
+        "location": "江苏泰州",
+        "most_recent_tweet_id": "2113399165262954594",
+        "name": "一朝往事随流水",
+        "pinned_tweet_id": "2111110847728668792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091849876154023937/1792233297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110737384619065344/WLUrC6A2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 296,
+          "following_count": 53,
+          "like_count": 2473,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 294
+        },
+        "url": "",
+        "username": "LinAei6g",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

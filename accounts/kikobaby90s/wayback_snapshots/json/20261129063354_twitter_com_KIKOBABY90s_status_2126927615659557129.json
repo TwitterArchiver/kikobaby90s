@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1745165412441206784",
+    "conversation_id": "2126927615659557129",
+    "created_at": "2026-11-29T06:33:54.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T07:33:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126927615659557129"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2001888968431034368",
+          "start": 3,
+          "username": "ChapulinCh76850"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126927615659557129",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 527
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126476695460782335",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ChapulinCh76850: yo nunka he abusado de las drogas yo las trato kon amor"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1745165412441206784",
+        "conversation_id": "2126927615659557129",
+        "created_at": "2026-11-29T06:33:54.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T07:33:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126927615659557129"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2001888968431034368",
+              "start": 3,
+              "username": "ChapulinCh76850"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126927615659557129",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 527
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126476695460782335",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ChapulinCh76850: yo nunka he abusado de las drogas yo las trato kon amor"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2001888968431034368",
+        "conversation_id": "2126476695460782335",
+        "created_at": "2026-11-28T00:42:06.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T01:42:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126476695460782335"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126476695460782335",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 44,
+          "impression_count": 22006,
+          "like_count": 1534,
+          "quote_count": 12,
+          "reply_count": 6,
+          "retweet_count": 527
+        },
+        "reply_settings": "everyone",
+        "text": "yo nunka he abusado de las drogas yo las trato kon amor"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T19:27:27.000Z",
+        "description": "我是粥粥 发点自己想发的 查成分回fo 温良人格ing 爱你们😽\n@KIKOBABY1910ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 33,
+                "username": "KIKOBABY1910ovo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KIKOBABY90s",
+                "end": 23,
+                "expanded_url": "https://t.me/KIKOBABY90s",
+                "start": 0,
+                "url": "https://t.co/J1sOuiCKyd"
+              }
+            ]
+          }
+        },
+        "id": "1745165412441206784",
+        "is_identity_verified": false,
+        "location": "🚪128/188/520",
+        "most_recent_tweet_id": "2126927615659557129",
+        "name": "RuGirll5BaBe1 ♱",
+        "pinned_tweet_id": "2096893834768584943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745165412441206784/1704915071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084268123428098048/lN6B9rBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1933,
+          "following_count": 122,
+          "like_count": 1944,
+          "listed_count": 4,
+          "media_count": 92,
+          "tweet_count": 686
+        },
+        "url": "https://t.co/J1sOuiCKyd",
+        "username": "KIKOBABY90s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-19T05:35:38.000Z",
+        "description": "✿\n𝙞𝙣𝙨𝙞𝙜𝙣𝙞𝙛𝙞𝙘𝙖𝙣𝙩",
+        "id": "2001888968431034368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126799461632360586",
+        "name": "solrmi",
+        "pinned_tweet_id": "2124250014545289306",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2001888968431034368/1789345616",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118969735802941440/SauR7V8K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 217,
+          "following_count": 37,
+          "like_count": 5719,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 1389
+        },
+        "url": "",
+        "username": "ChapulinCh76850",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

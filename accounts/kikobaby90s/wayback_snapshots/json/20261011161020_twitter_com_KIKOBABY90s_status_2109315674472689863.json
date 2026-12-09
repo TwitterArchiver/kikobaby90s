@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1745165412441206784",
+    "conversation_id": "2109301309526704545",
+    "created_at": "2026-10-11T16:10:20.000Z",
+    "display_text_range": [
+      8,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T17:10:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109315674472689863"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2070011332271718401",
+          "start": 0,
+          "username": "bAOre9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109315674472689863",
+    "in_reply_to_user_id": "2070011332271718401",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109304824311447840",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bAOre9 诶嘿嘿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1745165412441206784",
+        "conversation_id": "2109301309526704545",
+        "created_at": "2026-10-11T16:10:20.000Z",
+        "display_text_range": [
+          8,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T17:10:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109315674472689863"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2070011332271718401",
+              "start": 0,
+              "username": "bAOre9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109315674472689863",
+        "in_reply_to_user_id": "2070011332271718401",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109304824311447840",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bAOre9 诶嘿嘿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2070011332271718401",
+        "conversation_id": "2109301309526704545",
+        "created_at": "2026-10-11T15:27:13.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:27:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109304824311447840"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1745165412441206784",
+              "start": 0,
+              "username": "KIKOBABY90s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109304824311447840",
+        "in_reply_to_user_id": "1745165412441206784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109301309526704545",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KIKOBABY90s 才看出来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T19:27:27.000Z",
+        "description": "我是粥粥 发点自己想发的 查成分回fo 温良人格ing 爱你们😽\n@KIKOBABY1910ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 33,
+                "username": "KIKOBABY1910ovo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KIKOBABY90s",
+                "end": 23,
+                "expanded_url": "https://t.me/KIKOBABY90s",
+                "start": 0,
+                "url": "https://t.co/J1sOuiCKyd"
+              }
+            ]
+          }
+        },
+        "id": "1745165412441206784",
+        "is_identity_verified": false,
+        "location": "🚪128/188/520",
+        "most_recent_tweet_id": "2109315674472689863",
+        "name": "RuGirll5BaBe1 ♱",
+        "pinned_tweet_id": "2096893834768584943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745165412441206784/1704915071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084268123428098048/lN6B9rBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1868,
+          "following_count": 127,
+          "like_count": 1803,
+          "listed_count": 3,
+          "media_count": 90,
+          "tweet_count": 644
+        },
+        "url": "https://t.co/J1sOuiCKyd",
+        "username": "KIKOBABY90s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-25T05:10:47.000Z",
+        "description": "Naked\n我是豹豹\n我的https://t.co/5Pj8tlXd8s",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/m1kaela2blesse…",
+                "end": 36,
+                "expanded_url": "https://x.com/m1kaela2blessed?s=21",
+                "start": 13,
+                "url": "https://t.co/5Pj8tlXd8s"
+              }
+            ]
+          }
+        },
+        "id": "2070011332271718401",
+        "is_identity_verified": false,
+        "location": "窝",
+        "most_recent_tweet_id": "2109313077313413238",
+        "name": "bAO",
+        "pinned_tweet_id": "2088700991298543747",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070011332271718401/1787583381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070012526079655936/kwXMQMbm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 444,
+          "following_count": 34,
+          "like_count": 1331,
+          "listed_count": 0,
+          "media_count": 60,
+          "tweet_count": 487
+        },
+        "url": "",
+        "username": "bAOre9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

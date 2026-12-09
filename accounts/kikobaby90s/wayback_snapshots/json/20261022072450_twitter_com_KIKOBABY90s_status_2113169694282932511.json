@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1745165412441206784",
+    "conversation_id": "2113169694282932511",
+    "created_at": "2026-10-22T07:24:50.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T08:24:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113169694282932511"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2047290455533191168",
+          "start": 3,
+          "username": "Heal80327"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113169694282932511",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 830
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112469641822134528",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Heal80327: 盘点那些我最想看到的信息：\n一、微信红包 恭喜发财 大吉大利\n二、收款码到账通知\n三、转账请收款\n四、退款到账通知\n五、赞赏码到账通知\n六、仇人的死讯"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1745165412441206784",
+        "conversation_id": "2113169694282932511",
+        "created_at": "2026-10-22T07:24:50.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T08:24:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113169694282932511"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2047290455533191168",
+              "start": 3,
+              "username": "Heal80327"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113169694282932511",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 830
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112469641822134528",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Heal80327: 盘点那些我最想看到的信息：\n一、微信红包 恭喜发财 大吉大利\n二、收款码到账通知\n三、转账请收款\n四、退款到账通知\n五、赞赏码到账通知\n六、仇人的死讯"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047290455533191168",
+        "conversation_id": "2112469641822134528",
+        "created_at": "2026-10-20T09:03:05.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T10:03:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112469641822134528"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112469641822134528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 81,
+          "impression_count": 108258,
+          "like_count": 5834,
+          "quote_count": 75,
+          "reply_count": 157,
+          "retweet_count": 830
+        },
+        "reply_settings": "everyone",
+        "text": "盘点那些我最想看到的信息：\n一、微信红包 恭喜发财 大吉大利\n二、收款码到账通知\n三、转账请收款\n四、退款到账通知\n五、赞赏码到账通知\n六、仇人的死讯"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T19:27:27.000Z",
+        "description": "我是粥粥 发点自己想发的 查成分回fo 温良人格ing 爱你们😽\n@KIKOBABY1910ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 33,
+                "username": "KIKOBABY1910ovo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KIKOBABY90s",
+                "end": 23,
+                "expanded_url": "https://t.me/KIKOBABY90s",
+                "start": 0,
+                "url": "https://t.co/J1sOuiCKyd"
+              }
+            ]
+          }
+        },
+        "id": "1745165412441206784",
+        "is_identity_verified": false,
+        "location": "🚪128/188/520",
+        "most_recent_tweet_id": "2113169694282932511",
+        "name": "RuGirll5BaBe1 ♱",
+        "pinned_tweet_id": "2096893834768584943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745165412441206784/1704915071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084268123428098048/lN6B9rBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1879,
+          "following_count": 124,
+          "like_count": 1849,
+          "listed_count": 3,
+          "media_count": 91,
+          "tweet_count": 658
+        },
+        "url": "https://t.co/J1sOuiCKyd",
+        "username": "KIKOBABY90s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T12:26:15.000Z",
+        "description": "泛性恋||无门，正常私信会回||纯胖\n喜欢我请打钱谢谢呀𑣲₍ ᐢ. .ᐢ₎\n认出来我请来找我玩or装瞎\n玩推只是为了发点自己想发的",
+        "id": "2047290455533191168",
+        "is_identity_verified": false,
+        "location": "该怎么形容第一次见你的心",
+        "most_recent_tweet_id": "2113167787208364051",
+        "name": "Heal",
+        "pinned_tweet_id": "2108777672252051926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047290455533191168/1786979316",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089368009572073472/fe9lv4Z4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 284,
+          "following_count": 151,
+          "like_count": 6150,
+          "listed_count": 0,
+          "media_count": 114,
+          "tweet_count": 2056
+        },
+        "url": "",
+        "username": "Heal80327",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

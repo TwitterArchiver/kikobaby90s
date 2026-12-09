@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1745165412441206784",
+    "conversation_id": "2110201001768796349",
+    "created_at": "2026-10-18T09:28:28.000Z",
+    "display_text_range": [
+      7,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T10:28:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111751256591024637"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2071562256937295872",
+          "start": 0,
+          "username": "2ake9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111751256591024637",
+    "in_reply_to_user_id": "2071562256937295872",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111205993334153588",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@2ake9 😽"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1745165412441206784",
+        "conversation_id": "2110201001768796349",
+        "created_at": "2026-10-18T09:28:28.000Z",
+        "display_text_range": [
+          7,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T10:28:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111751256591024637"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2071562256937295872",
+              "start": 0,
+              "username": "2ake9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111751256591024637",
+        "in_reply_to_user_id": "2071562256937295872",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111205993334153588",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@2ake9 😽"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071562256937295872",
+        "conversation_id": "2110201001768796349",
+        "created_at": "2026-10-16T21:21:47.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T22:21:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111205993334153588"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1745165412441206784",
+              "start": 0,
+              "username": "KIKOBABY90s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111205993334153588",
+        "in_reply_to_user_id": "1745165412441206784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110201001768796349",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KIKOBABY90s 妈妈啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T19:27:27.000Z",
+        "description": "我是粥粥 发点自己想发的 查成分回fo 温良人格ing 爱你们😽\n@KIKOBABY1910ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 33,
+                "username": "KIKOBABY1910ovo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KIKOBABY90s",
+                "end": 23,
+                "expanded_url": "https://t.me/KIKOBABY90s",
+                "start": 0,
+                "url": "https://t.co/J1sOuiCKyd"
+              }
+            ]
+          }
+        },
+        "id": "1745165412441206784",
+        "is_identity_verified": false,
+        "location": "🚪128/188/520",
+        "most_recent_tweet_id": "2111751256591024637",
+        "name": "RuGirll5BaBe1 ♱",
+        "pinned_tweet_id": "2096893834768584943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745165412441206784/1704915071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084268123428098048/lN6B9rBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1872,
+          "following_count": 124,
+          "like_count": 1839,
+          "listed_count": 3,
+          "media_count": 92,
+          "tweet_count": 649
+        },
+        "url": "https://t.co/J1sOuiCKyd",
+        "username": "KIKOBABY90s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-29T11:52:02.000Z",
+        "description": "我是一个秘密的小号，毒虫ing……\n可以和我一起玩！",
+        "id": "2071562256937295872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111223144988180522",
+        "name": "美味的可口可乐我要喝大杯",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071562256937295872/1783691430",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071562636035076096/EKKe0_xP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 40,
+          "like_count": 23,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 89
+        },
+        "url": "",
+        "username": "2ake9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

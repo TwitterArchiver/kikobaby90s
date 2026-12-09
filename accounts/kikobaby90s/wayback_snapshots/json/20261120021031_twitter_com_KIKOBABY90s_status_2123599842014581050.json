@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1745165412441206784",
+    "conversation_id": "2123599842014581050",
+    "created_at": "2026-11-20T02:10:31.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T03:10:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123599842014581050"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2088940061937336320",
+          "start": 3,
+          "username": "salnaf9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123599842014581050",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 138
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123102656386515206",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @salnaf9: 很色情很低俗很随意的开头，所以就不要奢望有很纯情很高尚很完美的结局了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1745165412441206784",
+        "conversation_id": "2123599842014581050",
+        "created_at": "2026-11-20T02:10:31.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T03:10:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123599842014581050"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2088940061937336320",
+              "start": 3,
+              "username": "salnaf9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123599842014581050",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 138
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123102656386515206",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @salnaf9: 很色情很低俗很随意的开头，所以就不要奢望有很纯情很高尚很完美的结局了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088940061937336320",
+        "conversation_id": "2123102656386515206",
+        "created_at": "2026-11-18T17:14:53.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:14:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123102656386515206"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123102656386515206",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 68,
+          "impression_count": 43920,
+          "like_count": 1266,
+          "quote_count": 17,
+          "reply_count": 38,
+          "retweet_count": 138
+        },
+        "reply_settings": "everyone",
+        "text": "很色情很低俗很随意的开头，所以就不要奢望有很纯情很高尚很完美的结局了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T19:27:27.000Z",
+        "description": "我是粥粥 发点自己想发的 查成分回fo 温良人格ing 爱你们😽\n@KIKOBABY1910ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 33,
+                "username": "KIKOBABY1910ovo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KIKOBABY90s",
+                "end": 23,
+                "expanded_url": "https://t.me/KIKOBABY90s",
+                "start": 0,
+                "url": "https://t.co/J1sOuiCKyd"
+              }
+            ]
+          }
+        },
+        "id": "1745165412441206784",
+        "is_identity_verified": false,
+        "location": "🚪128/188/520",
+        "most_recent_tweet_id": "2123599842014581050",
+        "name": "RuGirll5BaBe1 ♱",
+        "pinned_tweet_id": "2096893834768584943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745165412441206784/1704915071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084268123428098048/lN6B9rBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1934,
+          "following_count": 121,
+          "like_count": 1924,
+          "listed_count": 4,
+          "media_count": 93,
+          "tweet_count": 680
+        },
+        "url": "https://t.co/J1sOuiCKyd",
+        "username": "KIKOBABY90s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T10:45:41.000Z",
+        "description": "我发着玩的˶ • × • ˶",
+        "id": "2088940061937336320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123464324148867375",
+        "name": "salna",
+        "pinned_tweet_id": "2113988371878228180",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088940061937336320/1786881736",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088959526016012289/dS-Gzn5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5626,
+          "following_count": 45,
+          "like_count": 1353,
+          "listed_count": 6,
+          "media_count": 16,
+          "tweet_count": 1231
+        },
+        "url": "",
+        "username": "salnaf9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

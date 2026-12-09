@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1745165412441206784",
+    "conversation_id": "2113530119901806943",
+    "created_at": "2026-10-23T07:17:02.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T08:17:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113530119901806943"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2084201724345204736",
+          "start": 3,
+          "username": "dkcy1109"
+        },
+        {
+          "end": 36,
+          "id": "1947765957658873860",
+          "start": 24,
+          "username": "AGZlove8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113530119901806943",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113516581968081303",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dkcy1109: 我是爱国者8964 @AGZlove8964的小号，大号骂人被冻了，估计一时半会儿申诉不回来，互关帮忙转发一下。"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [AGZlove8964].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "AGZlove8964",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "AGZlove8964"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1745165412441206784",
+        "conversation_id": "2113530119901806943",
+        "created_at": "2026-10-23T07:17:02.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T08:17:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113530119901806943"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2084201724345204736",
+              "start": 3,
+              "username": "dkcy1109"
+            },
+            {
+              "end": 36,
+              "id": "1947765957658873860",
+              "start": 24,
+              "username": "AGZlove8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113530119901806943",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113516581968081303",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dkcy1109: 我是爱国者8964 @AGZlove8964的小号，大号骂人被冻了，估计一时半会儿申诉不回来，互关帮忙转发一下。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2084201724345204736",
+        "conversation_id": "2113516581968081303",
+        "created_at": "2026-10-23T06:23:15.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T07:23:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113516581968081303"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 22,
+              "id": "1947765957658873860",
+              "start": 10,
+              "username": "AGZlove8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113516581968081303",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 89,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "我是爱国者8964 @AGZlove8964的小号，大号骂人被冻了，估计一时半会儿申诉不回来，互关帮忙转发一下。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T19:27:27.000Z",
+        "description": "我是粥粥 发点自己想发的 查成分回fo 温良人格ing 爱你们😽\n@KIKOBABY1910ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 33,
+                "username": "KIKOBABY1910ovo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KIKOBABY90s",
+                "end": 23,
+                "expanded_url": "https://t.me/KIKOBABY90s",
+                "start": 0,
+                "url": "https://t.co/J1sOuiCKyd"
+              }
+            ]
+          }
+        },
+        "id": "1745165412441206784",
+        "is_identity_verified": false,
+        "location": "🚪128/188/520",
+        "most_recent_tweet_id": "2113530119901806943",
+        "name": "RuGirll5BaBe1 ♱",
+        "pinned_tweet_id": "2096893834768584943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745165412441206784/1704915071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084268123428098048/lN6B9rBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1879,
+          "following_count": 124,
+          "like_count": 1852,
+          "listed_count": 3,
+          "media_count": 91,
+          "tweet_count": 659
+        },
+        "url": "https://t.co/J1sOuiCKyd",
+        "username": "KIKOBABY90s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-03T08:59:13.000Z",
+        "description": "大号@AGZlove8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 2,
+                "username": "AGZlove8964"
+              }
+            ]
+          }
+        },
+        "id": "2084201724345204736",
+        "is_identity_verified": false,
+        "location": "你的马眼里",
+        "most_recent_tweet_id": "2113519434837241892",
+        "name": "愛國者8964 🇹🇼（二世）",
+        "pinned_tweet_id": "2113516581968081303",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084201724345204736/1792737422",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113519165277700097/N0LNs2tM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 58,
+          "like_count": 140,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 15
+        },
+        "url": "",
+        "username": "dkcy1109",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
