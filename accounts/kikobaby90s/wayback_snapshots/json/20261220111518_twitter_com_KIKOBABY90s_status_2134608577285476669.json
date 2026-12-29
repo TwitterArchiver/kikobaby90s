@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1745165412441206784",
+    "conversation_id": "2134608577285476669",
+    "created_at": "2026-12-20T11:15:18.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T12:15:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134608577285476669"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1401185047835598850",
+          "start": 3,
+          "username": "OctoberSama"
+        },
+        {
+          "end": 29,
+          "id": "1590939682568736769",
+          "start": 17,
+          "username": "ColesPerson"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134608577285476669",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134226447330136247",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @OctoberSama: @ColesPerson 吸禁品"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1745165412441206784",
+        "conversation_id": "2134608577285476669",
+        "created_at": "2026-12-20T11:15:18.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T12:15:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134608577285476669"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1401185047835598850",
+              "start": 3,
+              "username": "OctoberSama"
+            },
+            {
+              "end": 29,
+              "id": "1590939682568736769",
+              "start": 17,
+              "username": "ColesPerson"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134608577285476669",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134226447330136247",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @OctoberSama: @ColesPerson 吸禁品"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1401185047835598850",
+        "conversation_id": "2134139997846655346",
+        "created_at": "2026-12-19T09:56:51.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T10:56:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134226447330136247"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1590939682568736769",
+              "start": 0,
+              "username": "ColesPerson"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134226447330136247",
+        "in_reply_to_user_id": "1590939682568736769",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 7418,
+          "like_count": 417,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134139997846655346",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ColesPerson 吸禁品"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T19:27:27.000Z",
+        "description": "我是粥粥 发点自己想发的 查成分回fo \n私信只回口令 不要问我莫名其妙的问题\n温良人格ing 爱你们😽\n@KIKOBABY1910ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 53,
+                "username": "KIKOBABY1910ovo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KIKOBABY90s",
+                "end": 23,
+                "expanded_url": "https://t.me/KIKOBABY90s",
+                "start": 0,
+                "url": "https://t.co/J1sOuiDinL"
+              }
+            ]
+          }
+        },
+        "id": "1745165412441206784",
+        "is_identity_verified": false,
+        "location": "🚪128/188/520",
+        "most_recent_tweet_id": "2134608577285476669",
+        "name": "RuGirll5BaBe1 ♱",
+        "pinned_tweet_id": "2096893834768584943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745165412441206784/1704915071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084268123428098048/lN6B9rBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2065,
+          "following_count": 122,
+          "like_count": 1994,
+          "listed_count": 5,
+          "media_count": 97,
+          "tweet_count": 711
+        },
+        "url": "https://t.co/J1sOuiDinL",
+        "username": "KIKOBABY90s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-05T14:32:11.000Z",
+        "description": "妈妈&妹妹&爱人&主人: @MZTNHZKbycw",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 13,
+                "username": "MZTNHZKbycw"
+              }
+            ]
+          }
+        },
+        "id": "1401185047835598850",
+        "is_identity_verified": false,
+        "location": "距你-15cm",
+        "most_recent_tweet_id": "2134555787422994561",
+        "name": "十月",
+        "pinned_tweet_id": "2133580782614839388",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1401185047835598850/1622903612",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1665002248873836544/yx8WobC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 286,
+          "following_count": 2540,
+          "like_count": 30887,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 1081
+        },
+        "url": "",
+        "username": "OctoberSama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-11T05:29:24.000Z",
+        "description": "🚪8964，用来给南方大山里的孩子买姨妈巾/姨父巾用",
+        "id": "1590939682568736769",
+        "is_identity_verified": false,
+        "location": "Manhattan, NY",
+        "most_recent_tweet_id": "2134588376041066546",
+        "name": "不吃猫狗肉8964",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1590939682568736769/1797202650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132658027467812864/otxawMws_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2428,
+          "following_count": 1439,
+          "like_count": 39241,
+          "listed_count": 6,
+          "media_count": 973,
+          "tweet_count": 12402
+        },
+        "url": "",
+        "username": "ColesPerson",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

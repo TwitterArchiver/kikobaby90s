@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1745165412441206784",
+    "conversation_id": "2133538136781439397",
+    "created_at": "2026-12-18T12:46:49.000Z",
+    "display_text_range": [
+      22,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T13:46:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133906833404510427"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1744990296889335808",
+          "start": 0,
+          "username": "ddweed520"
+        },
+        {
+          "end": 21,
+          "id": "1920441675312173057",
+          "start": 11,
+          "username": "ddweed420"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133906833404510427",
+    "in_reply_to_user_id": "1744990296889335808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133538136781439397",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ddweed520 @ddweed420 全世界最好的卖家 补车费都来了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1792,
+        "media_key": "3_2133538120331042816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvZndEWIAAZk94.jpg",
+        "width": 828
+      },
+      {
+        "height": 1792,
+        "media_key": "3_2133538120364658688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvZndMXEAAFM_d.jpg",
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1745165412441206784",
+        "conversation_id": "2133538136781439397",
+        "created_at": "2026-12-18T12:46:49.000Z",
+        "display_text_range": [
+          22,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T13:46:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133906833404510427"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1744990296889335808",
+              "start": 0,
+              "username": "ddweed520"
+            },
+            {
+              "end": 21,
+              "id": "1920441675312173057",
+              "start": 11,
+              "username": "ddweed420"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133906833404510427",
+        "in_reply_to_user_id": "1744990296889335808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133538136781439397",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ddweed520 @ddweed420 全世界最好的卖家 补车费都来了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133538120331042816",
+            "3_2133538120364658688"
+          ]
+        },
+        "author_id": "1744990296889335808",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2133538136781439397",
+        "created_at": "2026-12-17T12:21:45.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T13:21:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133538136781439397"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0GkoZAhjSS",
+              "end": 30,
+              "expanded_url": "https://x.com/ddweed520/status/2133538136781439397/photo/1",
+              "media_key": "3_2133538120331042816",
+              "start": 7,
+              "url": "https://t.co/0GkoZAhjSS"
+            },
+            {
+              "display_url": "pic.x.com/0GkoZAhjSS",
+              "end": 30,
+              "expanded_url": "https://x.com/ddweed520/status/2133538136781439397/photo/2",
+              "media_key": "3_2133538120364658688",
+              "start": 7,
+              "url": "https://t.co/0GkoZAhjSS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133538136781439397",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2133538120331042816"
+          },
+          {
+            "media_key": "3_2133538120364658688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1580,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "迪迪心里苦😖 https://t.co/0GkoZAhjSS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T19:27:27.000Z",
+        "description": "我是粥粥 发点自己想发的 查成分回fo \n私信只回口令 不要问我莫名其妙的问题\n温良人格ing 爱你们😽\n@KIKOBABY1910ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 53,
+                "username": "KIKOBABY1910ovo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KIKOBABY90s",
+                "end": 23,
+                "expanded_url": "https://t.me/KIKOBABY90s",
+                "start": 0,
+                "url": "https://t.co/J1sOuiDinL"
+              }
+            ]
+          }
+        },
+        "id": "1745165412441206784",
+        "is_identity_verified": false,
+        "location": "🚪128/188/520",
+        "most_recent_tweet_id": "2133906833404510427",
+        "name": "RuGirll5BaBe1 ♱",
+        "pinned_tweet_id": "2096893834768584943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745165412441206784/1704915071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084268123428098048/lN6B9rBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1988,
+          "following_count": 121,
+          "like_count": 1991,
+          "listed_count": 5,
+          "media_count": 97,
+          "tweet_count": 709
+        },
+        "url": "https://t.co/J1sOuiDinL",
+        "username": "KIKOBABY90s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-10T07:51:23.000Z",
+        "description": "请联系@ddweed420",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 3,
+                "username": "ddweed420"
+              }
+            ]
+          }
+        },
+        "id": "1744990296889335808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133659307723907148",
+        "name": "小迪weed（大麻）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1744990296889335808/1796233474",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128183512767606784/9c7ViuAz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 224,
+          "following_count": 7,
+          "like_count": 30,
+          "listed_count": 1,
+          "media_count": 44,
+          "tweet_count": 51
+        },
+        "url": "",
+        "username": "ddweed520",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-08T11:32:49.000Z",
+        "description": "每個人身體裡都缺少THC 所以這個世界才那麼糟糕\n恋人@ddweed520\n请通过下方链接联系TG其他都是骗子❗️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 27,
+                "username": "ddweed520"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/DD420X",
+                "end": 23,
+                "expanded_url": "http://t.me/DD420X",
+                "start": 0,
+                "url": "https://t.co/Pv3ORuMVQM"
+              }
+            ]
+          }
+        },
+        "id": "1920441675312173057",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133878160995598490",
+        "name": "迪迪weed（大麻）",
+        "pinned_tweet_id": "2127219153430028500",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1920441675312173057/1794134667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079631240072998912/85et1SjZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3140,
+          "following_count": 28,
+          "like_count": 990,
+          "listed_count": 3,
+          "media_count": 49,
+          "tweet_count": 307
+        },
+        "url": "https://t.co/Pv3ORuMVQM",
+        "username": "ddweed420",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
